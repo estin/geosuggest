@@ -1009,17 +1009,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "geosuggest-examples"
-version = "0.1.0"
-dependencies = [
- "geosuggest-core",
- "geosuggest-utils",
- "tokio",
- "tracing",
- "tracing-subscriber",
-]
-
-[[package]]
 name = "geosuggest-utils"
 version = "0.9.0"
 dependencies = [
@@ -1556,9 +1545,9 @@ dependencies = [
 
 [[package]]
 name = "kiddo"
-version = "6.3.1"
+version = "6.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aec3e974af09683a6e0c399a5e929787434102719dbb2614b282e713e2cc00d8"
+checksum = "302df6ce3cc13782b6ea7171686366e712f0e22325086c6742ff9fba80e0c3a4"
 dependencies = [
  "aligned-vec",
  "array-init",
