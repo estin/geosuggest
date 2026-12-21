@@ -39,7 +39,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 strsim = "0.11"
 
-itertools = "0.15"
+itertools = "0.16"
 rkyv = { version = "0.8" }
 
 topcoat = { version = "0.12", default-features = false, features = ["router", "serve"] }
